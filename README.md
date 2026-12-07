@@ -18,3 +18,5 @@ This is my personal portfolio website.
 ## Author
 Your Name
 
+Practising Git restore and revert.
+
